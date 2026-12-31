@@ -64,5 +64,131 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-CodeLint.Dev Tools is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://codelint.dev/
+CodeLint.Dev provides tools for building with large language models and AI agents, alongside developer utilities and personal finance calculators. The platform offers a public MCP server and REST API, enabling developers to integrate LLM-powered features, automate financial workflows, and enhance development productivity. It is free to use and focuses on open, extensible tooling for the AI and dev community.
+
+**Areas:** AI Tools · Agent Tools · Developer Tools · Finance Tools · Data Conversion · Network Security · Currency Exchange · Loan Calculator
+
+## CodeLint.Dev Tools on APIs.io
+
+Everything profiled for CodeLint.Dev Tools is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/codelint-dev/](https://apis.io/providers/codelint-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (9)
+
+- [CodeLint.Dev Tools Agentic commerce API](https://apis.io/apis/codelint-dev/codelint-dev-agentic-commerce-api/) — The Agentic commerce API from CodeLint.Dev Tools, for agentic commerce.
+- [CodeLint.Dev Tools Catalogue API](https://apis.io/apis/codelint-dev/codelint-dev-catalogue-api/) — The Catalogue API from CodeLint.Dev Tools, for catalogue.
+- [CodeLint.Dev Tools Data formats API](https://apis.io/apis/codelint-dev/codelint-dev-data-formats-api/) — The Data formats API from CodeLint.Dev Tools, for data formats.
+- [CodeLint.Dev Tools Dates & time API](https://apis.io/apis/codelint-dev/codelint-dev-dates-time-api/) — The Dates & time API from CodeLint.Dev Tools, for dates & time.
+- [CodeLint.Dev Tools Encoding, hashing & identifiers API](https://apis.io/apis/codelint-dev/codelint-dev-encoding-hashing-identifiers-api/) — The Encoding, hashing & identifiers API from CodeLint.Dev Tools, for encoding, hashing & identifiers.
+- [CodeLint.Dev Tools Finance arithmetic API](https://apis.io/apis/codelint-dev/codelint-dev-finance-arithmetic-api/) — The Finance arithmetic API from CodeLint.Dev Tools, for finance arithmetic.
+- [CodeLint.Dev Tools LLM engineering API](https://apis.io/apis/codelint-dev/codelint-dev-llm-engineering-api/) — The LLM engineering API from CodeLint.Dev Tools, for llm engineering.
+- [CodeLint.Dev Tools Payment formats & identifiers API](https://apis.io/apis/codelint-dev/codelint-dev-payment-formats-identifiers-api/) — The Payment formats & identifiers API from CodeLint.Dev Tools, for payment formats & identifiers.
+- [CodeLint.Dev Tools Schedules, patterns & networking API](https://apis.io/apis/codelint-dev/codelint-dev-schedules-patterns-networking-api/) — The Schedules, patterns & networking API from CodeLint.Dev Tools, for schedules, patterns & networking.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [CodeLint.Dev Tools Agentic Access](https://apis.io/agentic-access/codelint-dev/codelint-dev-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Codelint Dev Context](https://apis.io/jsonld/codelint-dev/codelint-dev-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [CodeLint.Dev Tools API Rules](https://apis.io/rules/codelint-dev/codelint-dev-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [CodeLint.Dev Tools Domain Security](https://apis.io/security/codelint-dev/codelint-dev-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://codelint.dev/)
+- [API reference](https://codelint.dev/reference)
+- [Blog](https://codelint.dev/blog)
+- [Terms of service](https://codelint.dev/terms)
+- [Privacy policy](https://codelint.dev/privacy)
+- [GitHub](https://github.com/SankhyaIO)
+
+## API Evangelist rating
+
+**Kin Score 36.2** — thin · rubric 0.46.0 · scored 2026-12-31
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 55.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 9.3 |
+| Access clarity | 17.0 |
+
+**Agent readiness 42.3** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 13.1** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/codelint-dev/](https://apis.io/providers/codelint-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for CodeLint.Dev Tools: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/codelint-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
